@@ -5,3 +5,4 @@
 - Té
 -Horchata
 -Cafe
+- Cerveza artesanal
